@@ -37,6 +37,8 @@
 
 [Number-Guessing-Game](https://github.com/bhavyareddy1925/number-guessing-game)
 
+[Student-Productivity-Analyzer](https://github.com/bhavyareddy1925/Student-Productivity-Analyzer)
+
 ## 📈 My Learning Journey
 
 **Learn → Practice → Build → Improve → Grow 🚀**
