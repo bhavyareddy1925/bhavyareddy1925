@@ -35,6 +35,8 @@
 
 [Resume-CV](https://bhavyareddy1925.github.io/Resume-CV/)
 
+[Resume-CV(Live Demo Link)](https://bhavyareddy1925.github.io/Resume-CV/⁠)
+
 [Number-Guessing-Game](https://github.com/bhavyareddy1925/number-guessing-game)
 
 [Student-Productivity-Analyzer](https://github.com/bhavyareddy1925/Student-Productivity-Analyzer)
